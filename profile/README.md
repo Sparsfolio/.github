@@ -1,4 +1,4 @@
-# Sparsfolio
+# Sparsfolio Research Lab
 
 <p align="center">
   <b>Invitation-only quantitative finance collective.</b><br/>
