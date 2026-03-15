@@ -1,6 +1,10 @@
 # Sparsfolio Research Lab
 
 <p align="center">
+  <img src="./assets/sparsfolio-header.svg" alt="Sparsfolio Header Banner" width="100%" />
+</p>
+
+<p align="center">
   <b>Invitation-only quantitative finance collective.</b><br/>
   Advanced AI + financial engineering for next-generation trading and investment research.
 </p>

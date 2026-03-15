@@ -1,0 +1,32 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="120" y1="60" x2="980" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <filter id="blur" x="-120" y="-120" width="1520" height="560" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+
+  <g filter="url(#blur)" opacity="0.35">
+    <circle cx="220" cy="70" r="90" fill="#22D3EE"/>
+    <circle cx="1050" cy="260" r="130" fill="#3B82F6"/>
+  </g>
+
+  <path d="M60 245C210 165 290 265 445 188C557 132 615 178 730 146C860 110 922 145 1020 120C1110 98 1170 128 1220 90" stroke="url(#accent)" stroke-width="7" stroke-linecap="round" opacity="0.9"/>
+
+  <g opacity="0.23" stroke="#93C5FD" stroke-width="2">
+    <path d="M85 245L85 90M160 245L160 110M235 245L235 100M310 245L310 120M385 245L385 95M460 245L460 130M535 245L535 112M610 245L610 140M685 245L685 120M760 245L760 98M835 245L835 125M910 245L910 118M985 245L985 132M1060 245L1060 112M1135 245L1135 138"/>
+  </g>
+
+  <text x="72" y="128" fill="#F8FAFC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="62" font-weight="700">SPARSFOLIO</text>
+  <text x="74" y="174" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23" font-weight="500">Advanced AI x Quantitative Finance</text>
+  <text x="74" y="208" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17">Stocks | Derivatives | Systematic Strategies</text>
+</svg>
