@@ -1,7 +1,7 @@
 # Sparsfolio Research Lab
 
 <p align="center">
-  <img src="./assets/sparsfolio-header.svg" alt="Sparsfolio Header Banner" width="100%" />
+  <img src="./assets/sparsfolio-header.png" alt="Sparsfolio Header Banner" width="100%" />
 </p>
 
 <p align="center">
